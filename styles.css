@@ -1,0 +1,53 @@
+.slider_image {
+    display: flex;
+    justify-content: center;
+}
+
+body {
+    background-color: darkgray;
+}
+
+.nav_buttons {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.nav-dot {
+    cursor: pointer;
+    background:none;
+    border:none;
+    margin:0;
+    padding:0;
+    height: 50px;
+    width: 50px;
+    text-align: center;
+    font-size: 30px;
+}
+
+.nav-dot.active {
+    color: rebeccapurple;
+}
+
+#left_arrow {
+    cursor: pointer;
+    background:none;
+    border:none;
+    margin:0;
+    padding:0;
+    height: 50px;
+    width: 50px;
+    text-align: center;
+    font-size: 30px;
+}
+
+#right_arrow {
+    cursor: pointer;
+    background:none;
+    border:none;
+    margin:0;
+    padding:0;
+    height: 50px;
+    width: 50px;
+    text-align: center;
+    font-size: 30px;
+}
